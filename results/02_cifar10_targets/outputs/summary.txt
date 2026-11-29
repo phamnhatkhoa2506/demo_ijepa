@@ -1,0 +1,4 @@
+- 100% nhãn: lần 1 (4 target) 57.4% | 2 target (A) 60.9% | 1 target (B) 55.9% | MAE 65.7%
+- 10% nhãn: lần 1 (4 target) 54.8% | 2 target (A) 58.4% | 1 target (B) 53.3% | MAE 63.6%
+- 1% nhãn: lần 1 (4 target) 42.6% | 2 target (A) 44.6% | 1 target (B) 39.1% | MAE 50.0%
+- kNN: lần 1 (4 target) 52.9% | 2 target (A) 57.6% | 1 target (B) 50.5% | MAE 59.7%

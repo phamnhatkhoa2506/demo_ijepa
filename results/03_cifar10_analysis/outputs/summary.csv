@@ -1,0 +1,5 @@
+,linear probe (%),precision@8 (%),silhouette (std+PCA)
+Random init,31.87,20.41,-0.09
+MAE,65.64,47.43,-0.01
+I-JEPA 4 target,57.24,40.28,-0.02
+I-JEPA 2 target (A),61.05,44.57,-0.01

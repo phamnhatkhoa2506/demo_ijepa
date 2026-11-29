@@ -1,0 +1,4 @@
+- 100% nhãn: I-JEPA 200ep 68.3% (seed: 67.6, 69.0) | MAE 200ep 71.1% (seed: 71.5, 70.8) | (nb04, 100ep: I-JEPA 64.3%, MAE 67.7%)
+- 10% nhãn: I-JEPA 200ep 57.5% (seed: 57.6, 57.5) | MAE 200ep 60.2% (seed: 60.0, 60.3) | (nb04, 100ep: I-JEPA 55.2%, MAE 57.6%)
+- 1% nhãn: I-JEPA 200ep 39.6% (seed: 39.6, 39.6) | MAE 200ep 44.0% (seed: 44.3, 43.8) | (nb04, 100ep: I-JEPA 37.6%, MAE 38.6%)
+- kNN: I-JEPA 200ep 58.3% (seed: 57.5, 59.0) | MAE 200ep 60.0% (seed: 60.9, 59.1) | (nb04, 100ep: I-JEPA 56.2%, MAE 55.0%)

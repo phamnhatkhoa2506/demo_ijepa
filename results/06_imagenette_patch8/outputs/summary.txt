@@ -1,0 +1,4 @@
+- 100% nhãn: patch 8 → I-JEPA 2t n/a | I-JEPA 4t n/a | MAE 72.1% || patch 16 (nb04) → I-JEPA 64.3% | MAE 67.7%
+- 10% nhãn: patch 8 → I-JEPA 2t n/a | I-JEPA 4t n/a | MAE 61.9% || patch 16 (nb04) → I-JEPA 55.2% | MAE 57.6%
+- 1% nhãn: patch 8 → I-JEPA 2t n/a | I-JEPA 4t n/a | MAE 43.4% || patch 16 (nb04) → I-JEPA 37.6% | MAE 38.6%
+- kNN: patch 8 → I-JEPA 2t n/a | I-JEPA 4t n/a | MAE 57.5% || patch 16 (nb04) → I-JEPA 56.2% | MAE 55.0%

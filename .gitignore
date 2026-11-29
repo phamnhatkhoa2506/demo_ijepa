@@ -1,0 +1,16 @@
+# Checkpoint và trọng số mô hình (rất nặng, tải lại từ Kaggle output)
+*.pth.tar
+*.pth
+*.pt
+*.ckpt
+
+# Cache
+__pycache__/
+*.pyc
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Bí mật
+.env
+.env.*
+kaggle.json

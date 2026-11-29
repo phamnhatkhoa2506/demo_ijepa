@@ -1,0 +1,14 @@
+{
+  "id": "pnk123456/ijepa-06-imagenette-patch8",
+  "title": "IJEPA 06 Imagenette Patch8",
+  "code_file": "06_imagenette_patch8.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}

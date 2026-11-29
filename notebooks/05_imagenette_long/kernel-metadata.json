@@ -1,0 +1,14 @@
+{
+  "id": "pnk123456/ijepa-05-imagenette-long",
+  "title": "IJEPA 05 Imagenette Long",
+  "code_file": "05_imagenette_long.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}

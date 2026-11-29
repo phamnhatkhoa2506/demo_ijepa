@@ -1,0 +1,4 @@
+- 100% nhãn: I-JEPA 64.3% | MAE 67.7% | Random 41.4% | Supervised từ đầu 68.8%
+- 10% nhãn: I-JEPA 55.2% | MAE 57.6% | Random 32.6% | Supervised từ đầu 49.9%
+- 1% nhãn: I-JEPA 37.6% | MAE 38.6% | Random 22.2% | Supervised từ đầu 31.8%
+- kNN: I-JEPA 56.2% | MAE 55.0% | Random 31.3%

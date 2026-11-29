@@ -1,0 +1,2 @@
+epoch,itr,loss,mask-A,mask-B,time (ms)
+1,0,0.47916,129.00000,48.00000,3492

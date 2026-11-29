@@ -1,0 +1,14 @@
+{
+  "id": "pnk123456/ijepa-02-cifar10-targets",
+  "title": "IJEPA 02 CIFAR10 Targets",
+  "code_file": "02_cifar10_targets.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}

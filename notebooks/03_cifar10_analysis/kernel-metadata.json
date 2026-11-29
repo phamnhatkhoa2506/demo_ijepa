@@ -1,0 +1,13 @@
+{
+  "id": "pnk123456/ijepa-03-cifar10-analysis",
+  "title": "IJEPA 03 CIFAR10 Analysis",
+  "code_file": "03_cifar10_analysis.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": ["pnk123456/ijepa-01-cifar10", "pnk123456/ijepa-02-cifar10-targets"]
+}
