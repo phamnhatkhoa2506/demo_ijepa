@@ -35,7 +35,7 @@ Notebook chỉ đọc kết quả trong `demo/data/` và `demo/figures/`, không
 
 Cần tài khoản Kaggle dùng được GPU và Internet, cùng Kaggle CLI đã đăng nhập (`pip install kaggle`).
 
-1. Trong `notebooks/<tên>/kernel-metadata.json`, đổi `pnk123456` thành username Kaggle của bạn (cả `id` và `kernel_sources`).
+1. Trong `notebooks/<tên>/kernel-metadata.json`, đổi thành username Kaggle của bạn (cả `id` và `kernel_sources`).
 2. Chạy (ví dụ với notebook 01):
 
 ```bash
